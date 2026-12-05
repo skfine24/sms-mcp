@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local data and secrets
+photos/
+android/sms-bridge.keystore
+
+# Build outputs
+android/build/
+*.bak
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
